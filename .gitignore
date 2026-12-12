@@ -1,0 +1,11 @@
+.env
+database/
+logs/
+quarantine/
+temp/
+__pycache__/
+*.pyc
+*.xlsx
+*.csv
+tasks_data.json
+.venv/
